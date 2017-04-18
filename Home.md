@@ -19,7 +19,7 @@ hw
 * display
  - <s>still getting that weird draw artifact like it's not powered on properly. Maybe its the backlight becuase of the tint. hmm. test that, try turning the backlight off<s> Well its backlight burn. Stock firmware does it too.
  - i'm sure we can draw faster. push the FPGA
- - <s>weird pixel offset. Should I draw more columns? qemu has the border columns stuff. to investigate<s> Bug
+ - <s>weird pixel offset. Should I draw more columns? qemu has the border columns stuff. to investigate</s> Bug
  - <s>change dma for display to send one column at a time to save ram</s>
  - fix display driver mutex unlock (although it can still queue another)
 * compass
@@ -57,7 +57,7 @@ hw
 * reference counting on peripheral usage so we can shut some down when not required.
 * saving settings to flash (where in the rom?) (Danger zone)
  - figure out flash layout/filesystem/etc
-* <s>get rid of uGUI (it only does font at the mo)<s> Hello nGFX!
+* <s>get rid of uGUI (it only does font at the mo)</s> Hello nGFX!
 * clean it all up
 
 features
@@ -65,12 +65,12 @@ features
 * system settings in system app
 * sub menus
 * scroll layers
-* <s>fonts<s>
-* <s>resources<s>
-* <s>resource loading<s>
-* <s>image support<s>
-* <s>png<s>
-* <s>bitmap layer<s>
+* <s>fonts</s>
+* <s>resources</s>
+* <s>resource loading</s>
+* <s>image support</s>
+* <s>png</s>
+* <s>bitmap layer</s>
 * notification
 * window popups
 * winow popup obscuredarea handling
