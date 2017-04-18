@@ -7,7 +7,7 @@ hw
 * bluetooth
  - bluetooth stack
  - sniffing tools?
-* implement flash driver fully
+* implement flash driver fully. We now have partial support. You can read and write. No CFI commands for erase (i'm not brave enough to even test them)
 * gyro + accel
  - finish i2c device driver. expost all layers above
  - tie into backlight on and calibrate that stuff
@@ -55,7 +55,7 @@ hw
 * the whole system status struct and systemsettings struct. do we need this?
 * rtc. implement the rest of the notification time scales (year month)
 * reference counting on peripheral usage so we can shut some down when not required.
-* saving settings to flash (where in the rom?)
+* saving settings to flash (where in the rom?) (Danger zone)
  - figure out flash layout/filesystem/etc
 * get rid of uGUI (it only does font at the mo)
 * clean it all up
@@ -75,6 +75,7 @@ features
 * window popups
 * winow popup obscuredarea handling
 * animation
+* That batshit insane looking bitmap animation sequence gubbins
 * a crapload of other apis
 * all that sleep and health stuff
 
