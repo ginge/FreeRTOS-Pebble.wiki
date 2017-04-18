@@ -17,9 +17,9 @@ hw
 * bootloader also inits some pins that I don't know about yet. Figure it out (Kratz9?)
 * power saving
 * display
- - still getting that weird draw artifact like it's not powered on properly. Maybe its the backlight becuase of the tint. hmm. test that, try turning the backlight off
+ - <s>still getting that weird draw artifact like it's not powered on properly. Maybe its the backlight becuase of the tint. hmm. test that, try turning the backlight off<s> Well its backlight burn. Stock firmware does it too.
  - i'm sure we can draw faster. push the FPGA
- - weird pixel offset. Should I draw more columns? qemu has the border columns stuff. to investigate
+ - <s>weird pixel offset. Should I draw more columns? qemu has the border columns stuff. to investigate<s> Bug
  - <s>change dma for display to send one column at a time to save ram</s>
  - fix display driver mutex unlock (although it can still queue another)
 * compass
@@ -65,11 +65,12 @@ features
 * system settings in system app
 * sub menus
 * scroll layers
-* fonts
-* resources
-* resource loading
-* image support
-* png
+* <s>fonts<s>
+* <s>resources<s>
+* <s>resource loading<s>
+* <s>image support<s>
+* <s>png<s>
+* <s>bitmap layer<s>
 * notification
 * window popups
 * winow popup obscuredarea handling
@@ -90,3 +91,11 @@ whimsey
 * rewrite cordinate system to allow deciamls in drawing
 * vector rasteriser
 * menu animation tetris blocks
+
+
+Other
+-----
+New menu icons (or a nice set of icons would be good)
+App icons
+fonts
+New splash screen
