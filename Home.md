@@ -57,7 +57,7 @@ hw
 * reference counting on peripheral usage so we can shut some down when not required.
 * saving settings to flash (where in the rom?) (Danger zone)
  - figure out flash layout/filesystem/etc
-* get rid of uGUI (it only does font at the mo)
+* <s>get rid of uGUI (it only does font at the mo)<s> Hello nGFX!
 * clean it all up
 
 features
