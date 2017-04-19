@@ -78,6 +78,7 @@ features
 * That batshit insane looking bitmap animation sequence gubbins
 * a crapload of other apis
 * all that sleep and health stuff
+* App icons. And in menu
 
 other
 -----
